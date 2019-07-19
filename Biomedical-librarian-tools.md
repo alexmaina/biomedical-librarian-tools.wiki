@@ -1,7 +1,7 @@
 Welcome to the biomedical-librarian-tools wiki!
 
-This Wiki describes the repository named biomedical-librarian-tools.
-The repository contains various tools that can be useful to biomedical librarians working in research institutes and institutes of higher learning.
+This Wiki describes the repository named _biomedical-librarian-tools_.
+The repository contains various tools that can be useful to biomedical librarians working in research institutes and institutes of higher learning specifically in the field of biology and medicine.
 
 The first tool is named [remove_duplicates.php](https://github.com/alexmaina/biomedical-librarian-tools/blob/master/remove_duplicates.php).
  
